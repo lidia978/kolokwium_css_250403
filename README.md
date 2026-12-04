@@ -1,3 +1,4 @@
+Autor Lidia Gielniak
 #Freelancer- odwzorowanie strony freelancer Agency- Start Bootstrap
 
 ##co zawiera strona
