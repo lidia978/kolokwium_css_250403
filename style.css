@@ -15,3 +15,30 @@
     padding: 0 20px;
 }
 
+/* MENU */
+.menu-glowne {
+    background-color: #212529;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+}
+
+.menu-srodek {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffc800;
+    text-decoration: none;
+}
+
+.menu-glowne nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 30px;
+    }
